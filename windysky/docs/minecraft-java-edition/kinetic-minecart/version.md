@@ -47,6 +47,6 @@ The latest development progress is displayed in a list.
 | 1.21 - 1.21.1     | <font color="limegreen">2.6.1+1.21.neoforge</font>        | -                     | LTS           |
 
 ## Forge
-| Minecraft Version | Stable Mod Version                            | Unstable Mod Version  |
-| :---------------- | :-------------------------------------------- | :-------------------- |
-| 1.20 - 1.20.1     | <font color="orange">2.1.1+1.20.forge</font>  | -                     |
+| Minecraft Version | Stable Mod Version                                | Unstable Mod Version  | Branch Status |
+| :---------------- | :------------------------------------------------ | :-------------------- | :------------ |
+| 1.20 - 1.20.1     | <font color="limegreen">2.6.1+1.20.forge</font>   | -                     | LTS           |
