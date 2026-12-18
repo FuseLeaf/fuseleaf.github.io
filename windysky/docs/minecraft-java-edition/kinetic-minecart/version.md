@@ -16,7 +16,7 @@ The latest development progress is displayed in a list.
 
 | Minecraft Version | Stable Mod Version                            | Unstable Mod Version                              | Branch Status |
 | :---------------- | :-------------------------------------------- | :------------------------------------------------ | :------------ |
-| 26.4              | <font color="limegreen">2.6.1+26.4</font>     | -                                                 | Mainline      |
+| 26.4.x            | <font color="limegreen">2.6.1+26.4</font>     | -                                                 | Mainline      |
 | 26.3              | <font color="limegreen">2.6.1+26.3</font>     | -                                                 | -             |
 | 26.2              | <font color="orange">2.5.0+26.2</font>        | -                                                 | -             |
 | 26.1.x            | <font color="limegreen">2.6.1+26.1</font>     | -                                                 | LTS           |
